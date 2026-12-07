@@ -5,7 +5,7 @@
 > Where nervous talkers become national leaders. The whole website is the journey from stage fear to confidence.
 
 - **Live site:** 
-- **Walkthrough video:** 
+- **Walkthrough video:** https://youtu.be/-SIxyJSVfGs?si=kpIJDhNkRtyHzhm3
 
 ## The idea
 InteractUp's promise is helping nervous students find their voice. So instead of a brochure, the site *is* that journey:
@@ -26,11 +26,8 @@ you start backstage in the dark, a spotlight follows your cursor and turns fears
 Plain HTML, CSS and vanilla JavaScript in a single `index.html`. No framework, no build step, no dependencies.
 Canvas 2D for effects, Web Audio API for the booth, SVG path animation for the trail. Fonts: Fraunces, Bricolage Grotesque, Caveat, Noto Sans (Google Fonts).
 
-## Run locally
-Open `index.html` in Chrome. For the microphone feature use a local server or the live https link:
-```
-python3 -m http.server 8000   # then visit http://localhost:8000
-```
+
+
 
 
 Content and facts are taken from the public interactup.in website.
