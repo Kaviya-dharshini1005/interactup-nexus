@@ -4,7 +4,7 @@
 
 > Where nervous talkers become national leaders. The whole website is the journey from stage fear to confidence.
 
-- **Live site:** 
+- **Live site:** https://interactup-nexus-rouge.vercel.app/
 - **Walkthrough video:** https://youtu.be/-SIxyJSVfGs?si=kpIJDhNkRtyHzhm3
 
 ## The idea
